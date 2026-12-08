@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TEHNIKE ART DEKOR – molerski, gipsani, keramičarski i dekorativni radovi u Beogradu. Kvalitet koji se vidi u svakom detalju.">
+  <title>TEHNIKE ART DEKOR | Beograd</title>
+  <style>
+    :root { --bg:#111210; --panel:#1b1c19; --gold:#c6a66b; --cream:#f3efe7; --muted:#b8b3a8; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:var(--bg); color:var(--cream); line-height:1.6; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1120px,92%); margin:auto; }
+    header { position:absolute; top:0; left:0; right:0; z-index:5; border-bottom:1px solid #ffffff20; }
+    nav { min-height:78px; display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .brand { font-size:17px; letter-spacing:2px; font-weight:800; }
+    .brand span { color:var(--gold); }
+    .navlinks { display:flex; gap:24px; color:#eee9df; font-size:13px; }
+    .hero { min-height:680px; display:flex; align-items:center; padding:130px 0 90px; position:relative; overflow:hidden;
+      background:radial-gradient(ellipse at 75% 35%,#6b5635 0%,#29251d 25%,#111210 68%); }
+    .hero:after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,#111210 5%,#111210dd 48%,transparent); }
+    .hero-content { position:relative; z-index:1; max-width:690px; }
+    .eyebrow { color:var(--gold); letter-spacing:3px; font-size:12px; font-weight:bold; text-transform:uppercase; }
+    h1 { font-size:clamp(42px,7vw,76px); line-height:1.04; margin:18px 0; letter-spacing:-2px; }
+    h1 span { color:var(--gold); }
+    .lead { max-width:540px; color:#d4cec2; font-size:18px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+    .btn { display:inline-block; padding:14px 22px; border-radius:3px; font-weight:bold; font-size:14px; }
+    .primary { background:var(--gold); color:#171510; }
+    .outline { border:1px solid #ffffff70; }
+    section { padding:82px 0; }
+    .section-tag { color:var(--gold); text-transform:uppercase; letter-spacing:2px; font-size:11px; font-weight:bold; }
+    h2 { font-size:clamp(30px,4vw,43px); line-height:1.15; margin:10px 0 14px; }
+    .intro { color:var(--muted); max-width:650px; }
+    .services { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:35px; }
+    .service { background:var(--panel); padding:27px 22px; border:1px solid #ffffff12; min-height:205px; }
+    .service .num { color:var(--gold); font-size:12px; letter-spacing:2px; }
+    .service h3 { margin:20px 0 9px; font-size:20px; }
+    .service p { color:var(--muted); font-size:14px; margin:0; }
+    .feature { background:#191a17; }
+    .feature-grid { display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:center; }
+    .visual { min-height:360px; background:linear-gradient(145deg,#4b4132,#27241e 48%,#121310); border:1px solid #c6a66b55; position:relative; display:flex; align-items:end; padding:25px; }
+    .visual:before { content:""; position:absolute; inset:22px; border:1px solid #ffffff30; }
+    .visual-label { position:relative; color:#f5eee1; letter-spacing:2px; font-size:12px; }
+    .checks { list-style:none; padding:0; margin:24px 0 0; }
+    .checks li { padding:9px 0; color:#d5d0c6; }
+    .checks li:before { content:"✓"; color:var(--gold); margin-right:12px; font-weight:bold; }
+    .gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:30px; }
+    .gallery div { min-height:190px; display:flex; align-items:end; padding:18px; color:#fff; font-weight:bold; letter-spacing:.5px; background:linear-gradient(145deg,#62513a,#28251f 65%,#171815); border:1px solid #ffffff18; }
+    .gallery div:nth-child(2) { background:linear-gradient(145deg,#77736a,#35332d 65%,#171815); }
+    .gallery div:nth-child(3) { background:linear-gradient(145deg,#78654d,#393027 65%,#171815); }
+    .contact { background:linear-gradient(110deg,#272219,#171815 70%); }
+    .contact-box { display:flex; justify-content:space-between; align-items:center; gap:30px; flex-wrap:wrap; }
+    .phone { color:var(--gold); font-size:clamp(25px,4vw,38px); font-weight:bold; }
+    footer { padding:25px 0; color:#9e998e; font-size:12px; border-top:1px solid #ffffff18; }
+    @media(max-width:800px) { .services { grid-template-columns:repeat(2,1fr); } .feature-grid { grid-template-columns:1fr; gap:30px; } }
+    @media(max-width:560px) { nav { min-height:68px; } .navlinks { gap:12px; font-size:11px; } .navlinks a:nth-child(2) { display:none; } .hero { min-height:620px; } .services { grid-template-columns:1fr; } .gallery { grid-template-columns:1fr; } .gallery div { min-height:160px; } section { padding:64px 0; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="#pocetna">TEHNIKE <span>ART DEKOR</span></a>
+        <div class="navlinks">
+          <a href="#usluge">Usluge</a><a href="#radovi">Naši radovi</a><a href="#kontakt">Kontakt</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="pocetna">
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="eyebrow">Beograd · Završni radovi u enterijeru</div>
+          <h1>Detalji prave<br><span>razliku.</span></h1>
+          <p class="lead">TEHNIKE ART DEKOR — kvalitet koji se vidi u svakom detalju. Molerski, gipsani, keramičarski i dekorativni radovi koji prostoru daju poseban izgled.</p>
+          <div class="actions">
+            <a class="btn primary" href="tel:+381604333161">Pozovite nas · 060 4333 161</a>
+            <a class="btn outline" href="#usluge">Pogledajte usluge</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="usluge">
+      <div class="wrap">
+        <div class="section-tag">Šta radimo</div>
+        <h2>Usluge koje podižu<br>izgled vašeg prostora.</h2>
+        <p class="intro">Pažljivo izvedeni završni radovi, posvećenost detaljima i urednost tokom svakog projekta.</p>
+        <div class="services">
+          <article class="service"><div class="num">01 / MOLERSKI</div><h3>Molerski radovi</h3><p>Krečenje, priprema i obrada zidova i plafona.</p></article>
+          <article class="service"><div class="num">02 / GIPSANI</div><h3>Gipsani radovi</h3><p>Gips-kartonski radovi, spušteni plafoni i dekorativni elementi.</p></article>
+          <article class="service"><div class="num">03 / KERAMIKA</div><h3>Keramičarski radovi</h3><p>Postavljanje keramike za kupatila, kuhinje i druge prostore.</p></article>
+          <article class="service"><div class="num">04 / DEKOR</div><h3>Dekorativne tehnike</h3><p>Posebne završne obrade i dekorativni efekti za jedinstven enterijer.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature">
+      <div class="wrap feature-grid">
+        <div class="visual"><div class="visual-label">TEHNIKE ART DEKOR · BEOGRAD</div></div>
+        <div>
+          <div class="section-tag">Naš pristup</div>
+          <h2>Kvalitet koji se vidi u svakom detalju.</h2>
+          <p class="intro">Svaki prostor zaslužuje pažnju. Cilj nam je da završni radovi budu uredni, precizni i usklađeni sa vašom idejom.</p>
+          <ul class="checks">
+            <li>Pažnja posvećena detaljima</li>
+            <li>Različite tehnike i završne obrade</li>
+            <li>Dogovor i planiranje radova</li>
+            <li>Beograd i okolina</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="radovi">
+      <div class="wrap">
+        <div class="section-tag">Inspiracija</div>
+        <h2>Prostor po vašoj meri.</h2>
+        <p class="intro">Ovde možete dodati fotografije svojih završenih radova kako bi budući klijenti videli kvalitet i stil izvođenja.</p>
+        <div class="gallery">
+          <div>Molerski radovi</div><div>Gipsani radovi</div><div>Dekorativne tehnike</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="kontakt">
+      <div class="wrap contact-box">
+        <div>
+          <div class="section-tag">Kontaktirajte nas</div>
+          <h2>Imate projekat na umu?</h2>
+          <p class="intro">Pozovite nas i razgovarajmo o vašim idejama i potrebnim radovima.</p>
+          <div class="phone">060 4333 161</div>
+          <p class="intro">Beograd, Srbija</p>
+        </div>
+        <a class="btn primary" href="tel:+381604333161">Pozovi odmah</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© <span id="year"></span> TEHNIKE ART DEKOR · Beograd. Sva prava zadržana.</div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
